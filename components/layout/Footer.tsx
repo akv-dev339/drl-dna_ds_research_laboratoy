@@ -38,7 +38,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="https://instagram.com"
+              href="https://www.instagram.com/dnadsresearchlab/"
               target="_blank"
               className="hover:text-cyan-400 transition"
             >
