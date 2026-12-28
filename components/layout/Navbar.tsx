@@ -11,6 +11,7 @@ export default function Navbar() {
   const links = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
+    { name: "Agri-Consultancy", path: "/agriculture-consultancy" },
     { name: "Team", path: "/team" },
     { name: "Training", path: "/training" },
     { name: "Events", path: "/events" },
