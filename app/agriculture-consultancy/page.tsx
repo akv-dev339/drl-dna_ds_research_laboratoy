@@ -232,7 +232,7 @@ export default function AgricultureConsultancyPage() {
           <div className="border border-green-500/60 rounded-xl px-7 py-4">
             <p className="text-3xl font-bold text-green-300">2×</p>
             <p className="text-sm font-medium">
-              President's Award Recipient
+              President's Award Winner
             </p>
           </div>
         </div>
